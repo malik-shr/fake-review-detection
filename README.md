@@ -219,17 +219,6 @@ The final model metrics reported in the thesis were therefore produced in a defi
 - **No ground truth in the sample:** The PC monitor reviews are unlabelled. "Classified as fake" is a model prediction, not a confirmed property of the review. The reported shares should be read as estimates that carry the model's error profile.
 - **Operationalisation:** The construct under study is fake reviews in general, but the labels operationalise it as computer-generated text (`CG`). The model therefore learns the characteristics of generated reviews. Whether the results transfer to other forms of fake reviews, especially manually written but paid ones, is an assumption that the data cannot verify.
 
-## How to cite
-
-**Author:** Malik Sharkawy, Martin-Luther-Universität Halle-Wittenberg
-
-If you refer to this work, please cite the thesis (APA 7th):
-
-> Sharkawy, M. (2026). _Fake Reviews auf Online-Plattformen: Eine empirische Untersuchung am Beispiel der Produktkategorie PC-Monitore_ [Unveröffentlichte Bachelorarbeit]. Martin-Luther-Universität Halle-Wittenberg.
-
-For the code and derived data, cite the repository:
-
-> Sharkawy, M. (2026). _fake-review-detection_ [Computersoftware]. GitHub. https://github.com/malik-shr/fake-review-detection
 
 ## References
 
